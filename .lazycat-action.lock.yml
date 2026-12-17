@@ -6,7 +6,7 @@ source:
     revision: 5335b281087ee961708efe06882686796f3f8226
     tag: v0.108.1
 fingerprint: sha256:4ad81175c5c8d6545883a07306c87c3cb355429282507fadf5235229bb095202
-status: packaged
+status: submitted
 images:
     - id: trilium
       source_ref: docker.io/triliumnext/trilium:v0.108.1@sha256:a07b23d5e68fa2d685c7eb1bae5d95165a4935911cb09664511ef3bf9c1a23e0
@@ -34,3 +34,17 @@ reviews:
       created_at: 2026-11-26T06:36:49.561Z
       submitted_at: 2026-11-26T06:36:49.680373033Z
       checked_at: 2026-12-17T09:41:57.300063879Z
+    - id: 25610
+      source:
+        kind: git
+        version: 0.108.1
+        ref: refs/tags/v0.108.1
+        revision: 5335b281087ee961708efe06882686796f3f8226
+        tag: v0.108.1
+      fingerprint: sha256:4ad81175c5c8d6545883a07306c87c3cb355429282507fadf5235229bb095202
+      application_version: 0.108.1
+      lpk_sha256: 6ac79d7ebf1fc01d2bce19336b5cb2be43a1d5ad371bca561c9c86b39c28eae2
+      status: waiting
+      created_at: 2026-12-17T09:47:11.952Z
+      submitted_at: 2026-12-17T09:47:12.26897745Z
+      checked_at: 2026-12-17T09:47:12.268978171Z
