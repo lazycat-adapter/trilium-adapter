@@ -161,8 +161,8 @@ application:
 services:
   trilium:
     # Official stable image baseline. The adapter replaces this reference with the delivered LazyCat image.
-    # upstream: docker.io/triliumnext/trilium:v0.109.0@sha256:a69c83bdc79bcaf4d1aba33eee25984856d82f2ae14cf6fa50e6e6dbb24e170d
-    image: registry.lazycat.cloud/peter/triliumnext/trilium:ac197ad34b7e75be
+    # upstream: docker.io/triliumnext/trilium:v0.109.1@sha256:132c068676b4b2ccdc24bab0ef685452dc175d9ef2ea44a8f4c24d5b12e36095
+    image: registry.lazycat.cloud/peter/triliumnext/trilium:76a31a765d4dd67a
     binds:
       - /lzcapp/var/trilium:/home/node/trilium-data
     environment:
